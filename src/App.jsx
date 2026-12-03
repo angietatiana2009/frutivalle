@@ -12,7 +12,7 @@ import SectionVitrina from './sections/SectionVitrina.jsx'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Inicio />} />
